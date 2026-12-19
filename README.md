@@ -2,6 +2,8 @@
 
 **An investment-diligence agent that remembers every claim a founder ever made, and notices when the story changes.**
 
+▶️ **[Watch the 3-minute demo](https://youtu.be/5g5YSEhRb-c)**
+
 A VC analyst meets the same startup four to six times before investing, and juggles forty other startups
 at the same time. Founders' numbers drift between meetings. Sometimes there's a good reason; sometimes there isn't.
 A *customer* becomes a *pilot*. ₹40 L MRR turns into "₹4.2 crore ARR", which works out to ₹35 L a month.

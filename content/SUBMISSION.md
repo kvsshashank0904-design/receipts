@@ -42,7 +42,7 @@ Streamlit app and as three collaborating Band agents (Listener, Detective, Scrib
 | Reddit | — | post the article link to r/aiagents (or r/llmdevs, r/sideproject, r/aimemory) |
 | Video | ✅ `video/Receipts_final.mp4` (3:31, 1080p) | — |
 | Thumbnail prompt | ✅ `content/thumbnail_prompt.md` | run it in Gemini (Nano Banana) with a teammate's photo |
-| YouTube | — | upload the edited video publicly with the thumbnail |
+| YouTube | ✅ https://youtu.be/5g5YSEhRb-c (public) | verify your phone in YouTube Studio, then the custom thumbnail can be added |
 | GitHub repo | ✅ https://github.com/kvsshashank0904-design/receipts (public) | — |
 
 **Never write the word "hackathon"** in the article, post, hashtags, video title or description.
