@@ -33,12 +33,13 @@ project, which is what the content guide asks for.
   - https://vectorize.io/what-is-agent-memory
 - Publish, then copy the public link.
 
-**3. Post on Reddit.** Make a *Link* post of your article URL in one of r/aiagents, r/llmdevs, r/sideproject, r/aimemory
-(each person picks a different one if possible). Title = your article title.
+**3. Post on Reddit (mandatory).** Your ready-made title, body and subreddit are in `content/team/reddit-posts.md`.
+Use a **Text** post, paste your article link where it says `<YOUR ARTICLE LINK>`, and leave "Add link" empty
+(new accounts get caught by Reddit's spam filter with link posts).
 
 **4. Post on LinkedIn.** Copy your post from the table above.
 - The repo link (https://github.com/kvsshashank0904-design/receipts) is already in the post.
-- **Tag Code.in** in the post.
+- **Tag Code.in:** in a comment, type `@Code.in` and pick **CODE.IN (E-Learning Providers)** from the list.
 - Post it.
 - **First comment:** your article link.
 - **Second comment:** `Try Hindsight here: https://github.com/vectorize-io/hindsight`
@@ -51,5 +52,5 @@ project, which is what the content guide asks for.
 - [ ] Article is public and opens in an incognito window
 - [ ] 3 Hindsight links work
 - [ ] At least 2 screenshots in the article
-- [ ] Reddit link post done
+- [ ] Reddit post done (text post from reddit-posts.md, link copied)
 - [ ] LinkedIn post with GitHub link, Code.in tagged, article link and Hindsight link as comments
