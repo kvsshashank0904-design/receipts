@@ -1,6 +1,6 @@
 # YouTube upload
 
-**File:** `video/Receipts_final.mp4` (3:31, 1080p). **Visibility:** Public.
+**File:** `video/Receipts_final_music.mp4` (3:31, 1080p, with background music). **Live:** https://youtu.be/5PRA-Q8fPcc **Visibility:** Public.
 
 ## Title
 I Built an AI That Remembers Every Lie a Founder Told
@@ -27,6 +27,8 @@ Code: https://github.com/kvsshashank0904-design/receipts
 Hindsight: https://github.com/vectorize-io/hindsight
 Hindsight docs: https://hindsight.vectorize.io/
 What is agent memory: https://vectorize.io/what-is-agent-memory
+
+Music: "Digital Ghosts" by Unicorn Heads (YouTube Audio Library)
 
 #AIAgents #AgentMemory #Hindsight
 
