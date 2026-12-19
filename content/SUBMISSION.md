@@ -36,13 +36,13 @@ Streamlit app and as three collaborating Band agents (Listener, Detective, Scrib
 |---|---|---|
 | Working app + Band agents + tests | ✅ done (`hindsight-hackathon/`) | — |
 | README with Hindsight explanation | ✅ `README.md` | — |
-| Article draft | ✅ `content/article.md` (4 screenshots in `docs/screenshots/`, already placed) | you: read it, publish on Medium/Dev.to/Hashnode. When pasting, upload the 4 images where the `![...]` lines are, or replace `kvsshashank0904-design` once the repo is public |
+| Article draft | ✅ `content/article.md` (4 screenshots in `docs/screenshots/`, already placed) | you: read it, publish on Medium/Dev.to/Hashnode. When pasting, upload the 4 images where the `![...]` lines are (or keep the GitHub image links, which work now) |
 | Title options | ✅ `content/titles.md` | each teammate picks a different one |
 | LinkedIn post | ✅ `content/linkedin_post.md` | post it; article link as first comment; Hindsight repo link as a comment; tag Code.in |
 | Reddit | — | post the article link to r/aiagents (or r/llmdevs, r/sideproject, r/aimemory) |
-| Video script | ✅ `content/video_script.md` | record your screen (OBS), send me the raw file, I'll edit it |
+| Video | ✅ `video/Receipts_final.mp4` (3:31, 1080p) | — |
 | Thumbnail prompt | ✅ `content/thumbnail_prompt.md` | run it in Gemini (Nano Banana) with a teammate's photo |
 | YouTube | — | upload the edited video publicly with the thumbnail |
-| GitHub repo | — | create the repo and push (I can do the git part once you say so) |
+| GitHub repo | ✅ https://github.com/kvsshashank0904-design/receipts (public) | — |
 
 **Never write the word "hackathon"** in the article, post, hashtags, video title or description.

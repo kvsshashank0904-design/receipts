@@ -1,6 +1,6 @@
 # LinkedIn posts for teammates
 
-Each person posts their own. Replace https://github.com/kvsshashank0904-design/receipts. Then:
+Each person posts their own. The repo link is already in each post. Then:
 1st comment = your article link. 2nd comment = "Try Hindsight here: https://github.com/vectorize-io/hindsight". Tag Code.in.
 
 ---------------------------------------------------------------- MEMBER 2 (memory banks article)

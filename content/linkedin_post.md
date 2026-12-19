@@ -1,6 +1,6 @@
 # LinkedIn post
 
-(Paste the text between the lines. Replace https://github.com/kvsshashank0904-design/receipts. Post the article URL as the FIRST comment,
+(Paste the text between the lines; the repo link is already in. Post the article URL as the FIRST comment,
 then add a second comment: "Try Hindsight here: https://github.com/vectorize-io/hindsight". Tag Code.in.)
 
 ---
