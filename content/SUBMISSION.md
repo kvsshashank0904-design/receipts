@@ -46,3 +46,13 @@ Streamlit app and as three collaborating Band agents (Listener, Detective, Scrib
 | GitHub repo | ✅ https://github.com/kvsshashank0904-design/receipts (public) | — |
 
 **Never write the word "hackathon"** in the article, post, hashtags, video title or description.
+
+## Live links (team lead)
+
+| What | Link |
+|---|---|
+| GitHub | https://github.com/kvsshashank0904-design/receipts |
+| YouTube | https://youtu.be/5PRA-Q8fPcc |
+| Article (Dev.to) | https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95 |
+| LinkedIn post | https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/ |
+| Reddit | (post the article link to r/aiagents and paste the URL here) |

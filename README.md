@@ -2,7 +2,7 @@
 
 **An investment-diligence agent that remembers every claim a founder ever made, and notices when the story changes.**
 
-▶️ **[Watch the 3-minute demo](https://youtu.be/5PRA-Q8fPcc)**
+▶️ **[Watch the 3-minute demo](https://youtu.be/5PRA-Q8fPcc)** · 📝 **[Read the write-up](https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95)** · 💬 [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/)
 
 A VC analyst meets the same startup four to six times before investing, and juggles forty other startups
 at the same time. Founders' numbers drift between meetings. Sometimes there's a good reason; sometimes there isn't.
