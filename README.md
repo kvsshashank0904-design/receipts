@@ -198,7 +198,7 @@ Each team member published their own write-up and posts about Receipts.
 
 | Member | Article | LinkedIn | Reddit |
 |---|---|---|---|
-| Shashank K.V.S | [Dev.to](https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/) | _link to add_ |
+| Shashank K.V.S | [Dev.to](https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/) | [r/aiagents](https://www.reddit.com/r/aiagents/s/HY5jPtotaQ) |
 | Member 2 | _to add_ | _to add_ | _to add_ |
 | Member 3 | _to add_ | _to add_ | _to add_ |
 | Member 4 | _to add_ | _to add_ | _to add_ |

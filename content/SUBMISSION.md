@@ -55,4 +55,4 @@ Streamlit app and as three collaborating Band agents (Listener, Detective, Scrib
 | YouTube | https://youtu.be/5PRA-Q8fPcc |
 | Article (Dev.to) | https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95 |
 | LinkedIn post | https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/ |
-| Reddit | (post the article link to r/aiagents and paste the URL here) |
+| Reddit | https://www.reddit.com/r/aiagents/s/HY5jPtotaQ |
