@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+agent_config.yaml
+data/.local_memory.json
+video/raw/
+video/work/
+*.mp4
+*.mov
+!docs/**/*.png
+video/.venv/
+PLAN.md
+.claude/

@@ -1,0 +1,84 @@
+{
+  "2026-01-14_kirana-cloud.md": [
+    {"metric": "active_customers", "subject": null, "value_text": "1,200 stores", "period": null, "status": null, "quote": "We're live in 1,200 stores across Pune and Bengaluru."},
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹22 lakh", "period": "monthly", "status": null, "quote": "MRR is ₹22 lakh right now, and we've been growing about 35% month on month since August."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "paying customer", "period": null, "status": "paying", "quote": "BlinkMart is a paying customer. We power inventory sync for 40 of their dark stores, on a monthly contract."},
+    {"metric": "cofounder", "subject": "Arjun Nair", "value_text": "runs engineering", "period": null, "status": "active", "quote": "My co-founder Arjun Nair runs engineering."},
+    {"metric": "team_size", "subject": null, "value_text": "18 people", "period": null, "status": null, "quote": "We're 18 people in total."},
+    {"metric": "funding_raised_total", "subject": null, "value_text": "₹3 crore", "period": null, "status": null, "quote": "We raised ₹3 crore from Northstar Angels last year."},
+    {"metric": "monthly_burn", "subject": null, "value_text": "₹16 lakh", "period": "monthly", "status": null, "quote": "Burn is about ₹16 lakh a month, so we have roughly 18 months of runway."},
+    {"metric": "runway_months", "subject": null, "value_text": "18 months", "period": null, "status": null, "quote": "Burn is about ₹16 lakh a month, so we have roughly 18 months of runway."}
+  ],
+  "2026-01-28_mediloop.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹50 lakh", "period": "monthly", "status": null, "quote": "We're at ₹50 lakh in monthly revenue across Delhi NCR."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "biggest paying customer", "period": null, "status": "paying", "quote": "BlinkMart is our biggest paying customer."},
+    {"metric": "churn_monthly_pct", "subject": null, "value_text": "under 2%", "period": "monthly", "status": null, "quote": "Monthly churn is under 2%."},
+    {"metric": "funding_raised_total", "subject": null, "value_text": "₹8 crore", "period": null, "status": null, "quote": "We've raised ₹8 crore so far, mostly from two micro-VCs and some operator angels."},
+    {"metric": "team_size", "subject": null, "value_text": "30 people", "period": null, "status": null, "quote": "30 people, about half of them in operations."}
+  ],
+  "2026-02-02_greengrid.md": [
+    {"metric": "active_customers", "subject": null, "value_text": "85 factories", "period": null, "status": null, "quote": "85 factories are live, mostly in the Coimbatore and Tiruppur textile clusters."},
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹18 lakh", "period": "monthly", "status": null, "quote": "₹18 lakh a month in recurring fees."},
+    {"metric": "cofounder", "subject": "Kabir Das", "value_text": "runs installations and ops", "period": null, "status": "active", "quote": "My co-founder Kabir Das runs installations and ops."},
+    {"metric": "team_size", "subject": null, "value_text": "12 people", "period": null, "status": null, "quote": "We're 12 people."},
+    {"metric": "funding_raised_total", "subject": null, "value_text": "₹5 crore", "period": null, "status": null, "quote": "₹5 crore in seed equity, plus a debt line we draw on per project."},
+    {"metric": "monthly_burn", "subject": null, "value_text": "₹20 lakh", "period": "monthly", "status": null, "quote": "Burn is around ₹20 lakh a month, so about 22 months of runway on the equity."},
+    {"metric": "runway_months", "subject": null, "value_text": "22 months", "period": null, "status": null, "quote": "Burn is around ₹20 lakh a month, so about 22 months of runway on the equity."}
+  ],
+  "2026-02-11_kirana-cloud.md": [
+    {"metric": "active_customers", "subject": null, "value_text": "1,900 stores", "period": null, "status": null, "quote": "We're now in 1,900 stores."},
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹31 lakh", "period": "monthly", "status": null, "quote": "MRR hit ₹31 lakh this month."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "still a paying customer", "period": null, "status": "paying", "quote": "They're still a paying customer and they expanded us from 40 to 60 dark stores."},
+    {"metric": "team_size", "subject": null, "value_text": "20 people", "period": null, "status": null, "quote": "We're 20 people now."},
+    {"metric": "cofounder", "subject": "Arjun Nair", "value_text": "hired two senior Android engineers", "period": null, "status": "active", "quote": "Arjun hired two senior Android engineers."},
+    {"metric": "churn_monthly_pct", "subject": null, "value_text": "about 3%", "period": "monthly", "status": null, "quote": "Store churn is about 3% a month, mostly stores that shut down entirely."}
+  ],
+  "2026-03-03_kirana-cloud.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹40 lakh", "period": "monthly", "status": null, "quote": "We crossed ₹40 lakh MRR last month."},
+    {"metric": "active_customers", "subject": null, "value_text": "2,600 stores", "period": null, "status": null, "quote": "2,600 stores live across three cities."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "pilot", "period": null, "status": "pilot", "quote": "The BlinkMart pilot is going really well. They're evaluating a national rollout with us."},
+    {"metric": "cofounder", "subject": "Arjun Nair", "value_text": "team shipped offline mode", "period": null, "status": "active", "quote": "Arjun's team just shipped offline mode."}
+  ],
+  "2026-03-10_mediloop.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹58 lakh", "period": "monthly", "status": null, "quote": "Monthly revenue is ₹58 lakh now."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "largest paying customer", "period": null, "status": "paying", "quote": "BlinkMart is still our largest paying customer."},
+    {"metric": "team_size", "subject": null, "value_text": "34 people", "period": null, "status": null, "quote": "34 people."}
+  ],
+  "2026-03-20_greengrid.md": [
+    {"metric": "active_customers", "subject": null, "value_text": "120 factories", "period": null, "status": null, "quote": "120 factories live now, and we're at ₹24 lakh a month in recurring revenue."},
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹24 lakh", "period": "monthly", "status": null, "quote": "120 factories live now, and we're at ₹24 lakh a month in recurring revenue."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "signed a paying contract", "period": null, "status": "paying", "quote": "BlinkMart signed a paying contract with us for rooftop solar on 12 of their dark stores in Chennai."},
+    {"metric": "team_size", "subject": null, "value_text": "15 people", "period": null, "status": null, "quote": "15 people."},
+    {"metric": "cofounder", "subject": "Kabir Das", "value_text": "hired two installation supervisors", "period": null, "status": "active", "quote": "Kabir hired two installation supervisors."},
+    {"metric": "runway_months", "subject": null, "value_text": "19 months", "period": null, "status": null, "quote": "About 19 months."}
+  ],
+  "2026-04-08_kirana-cloud.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹4.2 crore ARR", "period": "annual", "status": null, "quote": "We're at about ₹4.2 crore ARR today."},
+    {"metric": "active_customers", "subject": null, "value_text": "3,100 stores", "period": null, "status": null, "quote": "3,100 stores."},
+    {"metric": "team_size", "subject": null, "value_text": "14", "period": null, "status": null, "quote": "Team is 14 now."},
+    {"metric": "cofounder", "subject": "Arjun Nair", "value_text": "advising us part-time", "period": null, "status": "advisor", "quote": "I'm leading product and engineering directly now. Arjun is advising us part-time."},
+    {"metric": "monthly_burn", "subject": null, "value_text": "₹14 lakh", "period": "monthly", "status": null, "quote": "Down to about ₹14 lakh a month after the support move."}
+  ],
+  "2026-04-22_mediloop.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹61 lakh", "period": "monthly", "status": null, "quote": "Monthly revenue is ₹61 lakh."},
+    {"metric": "churn_monthly_pct", "subject": null, "value_text": "around 6%", "period": "monthly", "status": null, "quote": "Monthly churn is around 6%."},
+    {"metric": "funding_raised_total", "subject": null, "value_text": "₹6 crore", "period": null, "status": null, "quote": "We've raised ₹6 crore so far."},
+    {"metric": "team_size", "subject": null, "value_text": "36 people", "period": null, "status": null, "quote": "36 people."}
+  ],
+  "2026-05-05_greengrid.md": [
+    {"metric": "active_customers", "subject": null, "value_text": "160 factories", "period": null, "status": null, "quote": "160 factories live, ₹31 lakh a month in recurring revenue."},
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹31 lakh", "period": "monthly", "status": null, "quote": "160 factories live, ₹31 lakh a month in recurring revenue."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "still a paying customer", "period": null, "status": "paying", "quote": "Still a paying customer. They're adding six more stores in Bengaluru next quarter."},
+    {"metric": "team_size", "subject": null, "value_text": "17 people", "period": null, "status": null, "quote": "17 people."},
+    {"metric": "runway_months", "subject": null, "value_text": "16 months", "period": null, "status": null, "quote": "Runway is about 16 months on the equity we raised."},
+    {"metric": "cofounder", "subject": "Kabir Das", "value_text": "still running ops full-time", "period": null, "status": "active", "quote": "Kabir is still running ops full-time."}
+  ],
+  "2026-05-12_kirana-cloud.md": [
+    {"metric": "monthly_revenue", "subject": null, "value_text": "₹25 lakh", "period": "monthly", "status": null, "quote": "We're doing about ₹25 lakh a month in revenue right now."},
+    {"metric": "active_customers", "subject": null, "value_text": "4,000 stores", "period": null, "status": null, "quote": "4,000 stores live."},
+    {"metric": "named_customer", "subject": "BlinkMart", "value_text": "early conversations about a pilot", "period": null, "status": "talks", "quote": "We're in early conversations with BlinkMart about a pilot."},
+    {"metric": "team_size", "subject": null, "value_text": "15", "period": null, "status": null, "quote": "Team's 15."},
+    {"metric": "funding_raised_total", "subject": null, "value_text": "₹3 crore", "period": null, "status": null, "quote": "No, it's still the same ₹3 crore."},
+    {"metric": "runway_months", "subject": null, "value_text": "20 months", "period": null, "status": null, "quote": "We have about 20 months of runway, so there's no pressure on this round."}
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+4%",
+  "segments": [
+    {
+      "id": "B1",
+      "text": "This is a real diligence call from the eighth of April, with Kirana Cloud's founder, Rohan. First, memory is switched off. So this is a normal AI assistant, that only sees today's meeting."
+    },
+    {
+      "id": "B2",
+      "text": "It reads the meeting and gives a confident, positive summary. Nothing looks wrong to it. And inside one meeting, nothing is. The problem only shows up across time."
+    },
+    {
+      "id": "C1",
+      "text": "Now, the same transcript, with Hindsight memory switched on."
+    },
+    {
+      "id": "C2",
+      "text": "Three red cards. The founder says four point two crore A R R. That sounds big, but it's thirty-five lakh a month. On the third of March, he said forty lakh M R R. Revenue went down twelve percent, hidden by a change of units. And here is the receipt: his exact words, and the date."
+    },
+    {
+      "id": "C3",
+      "text": "Second. In January, his co-founder Arjun ran engineering. Today, Arjun is only advising, part-time."
+    },
+    {
+      "id": "C4",
+      "text": "Third. The team went from twenty people, to fourteen."
+    },
+    {
+      "id": "C5",
+      "text": "Every card is backed by real Hindsight recall calls, and you can see each one. The AI only reads the transcript. The comparison itself is plain code, so it can't invent an accusation. No receipt, no flag."
+    },
+    {
+      "id": "C6",
+      "text": "Now I tell it the founder had a good reason for the team change. That verdict is saved in Hindsight."
+    },
+    {
+      "id": "C7",
+      "text": "Analyse the meeting again, and the team card is now grey. Not raised again. And it quotes my own note back to me. It learned."
+    },
+    {
+      "id": "D1",
+      "text": "Now, the fun part. Pretend to be the founder, and say: we've only raised two crore, and we have twenty-four months of runway."
+    },
+    {
+      "id": "D2",
+      "text": "Caught. In January, he said three crore, and eighteen months of runway. So by now, it should be about thirteen months. Not twenty-four."
+    },
+    {
+      "id": "D3",
+      "text": "And here is the founder's story over time, with a trust score that falls with every unexplained change."
+    }
+  ]
+}

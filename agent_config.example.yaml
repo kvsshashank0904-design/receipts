@@ -1,0 +1,11 @@
+# Copy to agent_config.yaml (git-ignored) and fill in from the Band web app:
+# Agents > Connect remote agent  (do this three times, one per agent)
+receipts_listener:
+  agent_id: "<Listener agent ID>"
+  api_key: "<Listener API key>"
+receipts_detective:
+  agent_id: "<Detective agent ID>"
+  api_key: "<Detective API key>"
+receipts_scribe:
+  agent_id: "<Scribe agent ID>"
+  api_key: "<Scribe API key>"
