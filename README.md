@@ -192,6 +192,19 @@ data/claims_gold.json   reviewed extractions (also the eval set)
 - Rules cover nine metrics. Claims outside them (for example "NPS is 70") are not tracked yet.
 - A changed number is not proof of dishonesty. Receipts surfaces changes and the questions to ask; the analyst decides.
 
+## Team content
+
+Each team member published their own write-up and posts about Receipts.
+
+| Member | Article | LinkedIn | Reddit |
+|---|---|---|---|
+| Shashank K.V.S | [Dev.to](https://dev.to/shashank_kvs/40-lakh-mrr-became-42-crore-arr-hindsight-remembered-f95) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7540003560495722496/) | _link to add_ |
+| Member 2 | _to add_ | _to add_ | _to add_ |
+| Member 3 | _to add_ | _to add_ | _to add_ |
+| Member 4 | _to add_ | _to add_ | _to add_ |
+
+Demo video: https://youtu.be/5PRA-Q8fPcc
+
 ## Links
 
 - Hindsight: [GitHub](https://github.com/vectorize-io/hindsight) · [Docs](https://hindsight.vectorize.io/) ·
