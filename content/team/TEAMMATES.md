@@ -37,7 +37,7 @@ project, which is what the content guide asks for.
 (each person picks a different one if possible). Title = your article title.
 
 **4. Post on LinkedIn.** Copy your post from the table above.
-- Replace `<GITHUB_LINK>` with our repo link (team lead will send it).
+- Replace `https://github.com/kvsshashank0904-design/receipts` with our repo link (team lead will send it).
 - **Tag Code.in** in the post.
 - Post it.
 - **First comment:** your article link.

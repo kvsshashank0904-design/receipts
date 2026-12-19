@@ -23,7 +23,7 @@ How it works:
 • Every claim, flag and analyst verdict is stored in Hindsight agent memory with the date it was said
 • Three agents (Listener, Detective, Scribe) share one memory on Band
 
-Code: <GITHUB_LINK>
+Code: https://github.com/kvsshashank0904-design/receipts
 Hindsight: https://github.com/vectorize-io/hindsight
 Hindsight docs: https://hindsight.vectorize.io/
 What is agent memory: https://vectorize.io/what-is-agent-memory

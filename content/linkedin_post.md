@@ -1,6 +1,6 @@
 # LinkedIn post
 
-(Paste the text between the lines. Replace <GITHUB_LINK>. Post the article URL as the FIRST comment,
+(Paste the text between the lines. Replace https://github.com/kvsshashank0904-design/receipts. Post the article URL as the FIRST comment,
 then add a second comment: "Try Hindsight here: https://github.com/vectorize-io/hindsight". Tag Code.in.)
 
 ---
@@ -19,7 +19,7 @@ What I'd copy tomorrow:
 Without memory: "nothing looks inconsistent."
 With Hindsight agent memory: 3 changes, each with a receipt.
 
-Code: <GITHUB_LINK>
+Code: https://github.com/kvsshashank0904-design/receipts
 
 #AIAgents #AgentMemory #Hindsight #LLM
 ---

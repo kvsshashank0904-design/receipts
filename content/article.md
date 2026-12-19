@@ -60,11 +60,11 @@ Here's the before/after that makes the case. I ran the same April meeting twice.
 
 **Without memory**, the assistant read the transcript and said: *"Kirana Cloud shared 5 metrics. Nothing in this conversation looks inconsistent."* That's correct. Inside one meeting, nothing is inconsistent.
 
-![Without memory: "nothing in this conversation looks inconsistent"](https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/receipts/main/docs/screenshots/1-memory-off.jpg)
+![Without memory: "nothing in this conversation looks inconsistent"](https://raw.githubusercontent.com/kvsshashank0904-design/receipts/main/docs/screenshots/1-memory-off.jpg)
 
 **With memory**, the same transcript produced three red cards: the ARR/MRR revenue drop, the co-founder moving from "runs engineering" to "advising part-time", and the team shrinking from 20 to 14. Each card had the earlier quote and date attached.
 
-![With Hindsight memory: three red cards, each with a dated receipt](https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/receipts/main/docs/screenshots/2-memory-on-receipts.png)
+![With Hindsight memory: three red cards, each with a dated receipt](https://raw.githubusercontent.com/kvsshashank0904-design/receipts/main/docs/screenshots/2-memory-on-receipts.png)
 
 Most "agent memory" demos stay vague about what the memory is doing. Here it's concrete: the contradiction exists *only* across time. A stateless agent can't find it, however good the model is.
 
@@ -131,11 +131,11 @@ In practice:
 
 Each explanation also becomes a Hindsight **directive** on the brain bank, so `reflect` memos take into account the context I accepted.
 
-![After the analyst explains the team change, the alert is remembered and not raised again](https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/receipts/main/docs/screenshots/3-learned-not-raised-again.png)
+![After the analyst explains the team change, the alert is remembered and not raised again](https://raw.githubusercontent.com/kvsshashank0904-design/receipts/main/docs/screenshots/3-learned-not-raised-again.png)
 
 It also checks statements typed live. Pretend to be the founder, claim you've "only raised ₹2 crore", and it puts January's "₹3 crore from Northstar Angels" back in front of you:
 
-![A live statement checked against everything the founder said before](https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/receipts/main/docs/screenshots/4-try-to-fool-it.png)
+![A live statement checked against everything the founder said before](https://raw.githubusercontent.com/kvsshashank0904-design/receipts/main/docs/screenshots/4-try-to-fool-it.png)
 
 ## Three agents, one memory
 

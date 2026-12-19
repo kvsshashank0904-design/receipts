@@ -1,6 +1,6 @@
 # LinkedIn posts for teammates
 
-Each person posts their own. Replace <GITHUB_LINK>. Then:
+Each person posts their own. Replace https://github.com/kvsshashank0904-design/receipts. Then:
 1st comment = your article link. 2nd comment = "Try Hindsight here: https://github.com/vectorize-io/hindsight". Tag Code.in.
 
 ---------------------------------------------------------------- MEMBER 2 (memory banks article)
@@ -19,7 +19,7 @@ So Receipts uses two Hindsight agent memory banks:
 Without memory: "nothing looks inconsistent."
 With it: 3 flagged changes, each with a receipt.
 
-Code: <GITHUB_LINK>
+Code: https://github.com/kvsshashank0904-design/receipts
 
 #AIAgents #AgentMemory #Hindsight #LLM
 
@@ -36,7 +36,7 @@ In Receipts, the analyst's verdicts are stored in Hindsight agent memory, not in
 Before: every run starts from zero.
 After: the agent gets quieter where you trust it and louder where you don't.
 
-Code: <GITHUB_LINK>
+Code: https://github.com/kvsshashank0904-design/receipts
 
 #AIAgents #AgentMemory #Hindsight #AIMemory
 
@@ -52,6 +52,6 @@ Receipts runs as Listener, Detective and Scribe on Band, all backed by one Hinds
 
 No summaries of summaries. No lost context.
 
-Code: <GITHUB_LINK>
+Code: https://github.com/kvsshashank0904-design/receipts
 
 #AIAgents #MultiAgent #Hindsight #AgentMemory
